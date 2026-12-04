@@ -1,0 +1,23 @@
+
+{
+  "expo": {
+    "name": "Gracious Cutz",
+    "slug": "gracious-cutz",
+    "version": "1.0.0",
+    "scheme": "graciouscutz",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      "expo-router"
+    ],
+    "android": {
+      "package": "com.graciouscutz.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.graciouscutz.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
