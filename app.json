@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Gracious Cutz",
+    "slug": "gracious-cutz",
+    "scheme": "graciouscutz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#090909"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.graciouscutz.app"
+    },
+    "android": {
+      "package": "com.graciouscutz.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#090909"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": ["expo-router"]
+  }
+}
